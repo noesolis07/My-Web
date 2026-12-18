@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio web de Noé Neftalí Solís Martín — Desarrollo web, móvil, automatización Linux y creador de KRONK-OS." />
+  <meta name="theme-color" content="#0A0B0E" />
+  <meta property="og:title" content="Noé Solís · Ingeniería en TI & Desarrollo de Software" />
+  <meta property="og:description" content="Desarrollo aplicaciones web y móviles, automatizo entornos Linux y construyo soluciones reales de principio a fin." />
+  <meta property="og:type" content="website" />
+  <title>Noé Solís · Portafolio</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido principal</a>
+
+  <!-- Navbar fija -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        Noé Solís<span class="brand-dot" aria-hidden="true">.</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link is-active" href="#inicio">Inicio</a></li>
+          <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li><a class="nav-link" href="#stack">Stack</a></li>
+          <li><a class="nav-link" href="#lab">Lab / KRONK</a></li>
+          <li><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section-observe" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-badge mono">
+          <span class="status-dot" aria-hidden="true"></span>
+          Ingeniería en TI · Tulancingo, Hidalgo
+        </p>
+
+        <h1 class="hero-title" id="hero-title">
+          Noé Neftalí Solís Martín
+        </h1>
+
+        <p class="hero-subtitle">
+          Desarrollo aplicaciones web y móviles, automatizo entornos Linux y construyo soluciones reales de principio a fin.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#proyectos">
+            Ver proyectos
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/noesolis07" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+            </svg>
+            GitHub
+          </a>
+        </div>
+
+        <dl class="hero-meta mono" aria-label="Resumen técnico">
+          <div>
+            <dt>Enfoque</dt>
+            <dd>Full-Stack · Móvil · Linux</dd>
+          </div>
+          <div>
+            <dt>Formación</dt>
+            <dd>Ing. en TI · UTEC (7° cuatri)</dd>
+          </div>
+          <div>
+            <dt>Base</dt>
+            <dd>Debian / KRONK-OS</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Proyectos destacados -->
+    <section class="section section-observe" id="proyectos" aria-labelledby="proyectos-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker mono">// 01. proyectos</p>
+            <h2 class="section-title" id="proyectos-title">Proyectos destacados</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrar proyectos por categoría">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+            <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web / Backend</button>
+            <button class="filter-btn" type="button" data-filter="movil" aria-pressed="false">Móvil</button>
+            <button class="filter-btn" type="button" data-filter="linux" aria-pressed="false">Linux / Sistemas</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- 1. KRONK-OS -->
+          <article class="project-card" data-category="linux">
+            <div class="project-media media-kronk" aria-hidden="true">
+              <div class="media-grid"></div>
+              <div class="media-content">
+                <svg class="media-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5" />
+                  <line x1="12" y1="19" x2="20" y2="19" />
+                </svg>
+                <span class="media-label mono">KRONK-OS</span>
+              </div>
+              <span class="media-tag mono">ISO · Live-Build</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-categories mono">
+                <span>Linux / Sistemas</span>
+              </div>
+              <h3 class="project-title">KRONK-OS</h3>
+              <p class="project-description">
+                Distro personalizada basada en Debian + XFCE con Live-Build y scripts en Python/Bash.
+              </p>
+              <ul class="tag-list mono" aria-label="Tecnologías usadas">
+                <li>Debian</li>
+                <li>XFCE</li>
+                <li>Live-Build</li>
+                <li>Python</li>
+                <li>Bash</li>
+              </ul>
+              <div class="project-footer">
+                <a
+                  class="project-link"
+                  href="https://github.com/noesolis07/KRONK_ISO"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver repositorio
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. ControlLab -->
+          <article class="project-card" data-category="web">
+            <div class="project-media media-controllab" aria-hidden="true">
+              <div class="media-grid"></div>
+              <div class="media-content">
+                <svg class="media-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2" />
+                  <path d="M8.5 2h7" />
+                  <path d="M7 16h10" />
+                </svg>
+                <span class="media-label mono">ControlLab</span>
+              </div>
+              <span class="media-tag mono">RBAC · REST API</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-categories mono">
+                <span>Web / Backend</span>
+              </div>
+              <h3 class="project-title">ControlLab</h3>
+              <p class="project-description">
+                Sistema de préstamos de laboratorio químico con Node.js, Express, Mongoose, bcryptjs y MongoDB Atlas con roles.
+              </p>
+              <ul class="tag-list mono" aria-label="Tecnologías usadas">
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>MongoDB Atlas</li>
+                <li>Mongoose</li>
+                <li>bcryptjs</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-note mono">Gestión de préstamos con roles</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Mi Huella Verde -->
+          <article class="project-card" data-category="movil">
+            <div class="project-media media-huella" aria-hidden="true">
+              <div class="media-grid"></div>
+              <div class="media-content">
+                <svg class="media-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+                <span class="media-label mono">Mi Huella Verde</span>
+              </div>
+              <span class="media-tag mono">Android · ML</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-categories mono">
+                <span>Móvil</span>
+                <span class="badge-hackathon">Hackathon · Colaboración</span>
+              </div>
+              <h3 class="project-title">Mi Huella Verde (Hackathon)</h3>
+              <p class="project-description">
+                Prototipo móvil colaborativo desarrollado en hackathon con Kotlin, Jetpack Compose y clasificación de residuos usando Google Teachable Machine.
+              </p>
+              <ul class="tag-list mono" aria-label="Tecnologías usadas">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>Teachable Machine</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-note mono">Clasificación de residuos con IA</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. OFIMEX -->
+          <article class="project-card" data-category="movil web">
+            <div class="project-media media-ofimex" aria-hidden="true">
+              <div class="media-grid"></div>
+              <div class="media-content">
+                <svg class="media-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+                  <path d="M12 18h.01" />
+                </svg>
+                <span class="media-label mono">OFIMEX</span>
+              </div>
+              <span class="media-tag mono">Flutter · FastAPI</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-categories mono">
+                <span>Móvil</span>
+                <span>Web / Backend</span>
+              </div>
+              <h3 class="project-title">OFIMEX</h3>
+              <p class="project-description">
+                Marketplace de oficios desarrollado en Flutter/Dart y FastAPI/SQLite con verificación KYC.
+              </p>
+              <ul class="tag-list mono" aria-label="Tecnologías usadas">
+                <li>Flutter</li>
+                <li>Dart</li>
+                <li>FastAPI</li>
+                <li>SQLite</li>
+                <li>KYC</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-note mono">Marketplace de servicios</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Vínculo de Vida -->
+          <article class="project-card" data-category="web">
+            <div class="project-media media-vinculo" aria-hidden="true">
+              <div class="media-grid"></div>
+              <div class="media-content">
+                <svg class="media-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                  <path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" />
+                </svg>
+                <span class="media-label mono">Vínculo de Vida</span>
+              </div>
+              <span class="media-tag mono">Flask · Supabase</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-categories mono">
+                <span>Web / Backend</span>
+              </div>
+              <h3 class="project-title">Vínculo de Vida</h3>
+              <p class="project-description">
+                Plataforma de seguimiento materno y neonatal con Python (Flask), SQLite3 y Supabase.
+              </p>
+              <ul class="tag-list mono" aria-label="Tecnologías usadas">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>SQLite3</li>
+                <li>Supabase</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-note mono">Seguimiento clínico digital</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. TIMS-IC -->
+          <article class="project-card" data-category="web linux">
+            <div class="project-media media-tims" aria-hidden="true">
+              <div class="media-grid"></div>
+              <div class="media-content">
+                <svg class="media-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+                  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+                  <line x1="6" y1="6" x2="6.01" y2="6" />
+                  <line x1="6" y1="18" x2="6.01" y2="18" />
+                </svg>
+                <span class="media-label mono">TIMS-IC</span>
+              </div>
+              <span class="media-tag mono">Inventario TI · HGT</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-categories mono">
+                <span>Web / Backend</span>
+                <span>Linux / Sistemas</span>
+              </div>
+              <h3 class="project-title">TIMS-IC</h3>
+              <p class="project-description">
+                Sistema de inventario TI y soporte creado durante mi estadía en el Hospital General de Tulancingo.
+              </p>
+              <ul class="tag-list mono" aria-label="Tecnologías usadas">
+                <li>Inventario TI</li>
+                <li>Soporte Técnico</li>
+                <li>Sistemas</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-note mono">Hospital General de Tulancingo</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-state mono" id="empty-state" hidden>
+          No hay proyectos registrados en esta categoría.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sobre mí & Stack -->
+    <section class="section section-observe" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <div class="section-header-single">
+          <p class="section-kicker mono">// 02. sobre mí &amp; stack</p>
+          <h2 class="section-title" id="stack-title">Sobre mí &amp; Stack</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-card">
+            <h3 class="card-heading">Perfil</h3>
+            <p class="about-text">
+              Soy <strong>TSU en Desarrollo de Software Multiplataforma</strong> y actualmente curso el
+              <strong>7° cuatrimestre de Ingeniería en TI en la UTEC</strong>. Me enfoco en construir
+              aplicaciones funcionales y mantenibles, desde el backend y la base de datos hasta la interfaz
+              móvil o web.
+            </p>
+            <p class="about-text">
+              Cuento con experiencia en <strong>soporte técnico</strong> en el
+              <strong>Hospital General de Tulancingo</strong>, atendiendo infraestructura de TI,
+              equipos de cómputo y desarrollo de herramientas internas de inventario y control.
+            </p>
+            <ul class="about-highlights mono">
+              <li><span>TSU</span> Desarrollo de Software Multiplataforma</li>
+              <li><span>7°</span> Ingeniería en TI · UTEC</li>
+              <li><span>HGT</span> Soporte Técnico e Inventario TI</li>
+            </ul>
+          </div>
+
+          <div class="stack-grid" aria-label="Bloques de tecnologías">
+            <article class="stack-card">
+              <div class="stack-card-head">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+                <h3>Backend &amp; Web</h3>
+              </div>
+              <ul class="tag-list mono">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>FastAPI</li>
+                <li>web.py</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+            </article>
+
+            <article class="stack-card">
+              <div class="stack-card-head">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+                  <path d="M12 18h.01" />
+                </svg>
+                <h3>Móvil</h3>
+              </div>
+              <ul class="tag-list mono">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>Flutter</li>
+                <li>Dart</li>
+              </ul>
+            </article>
+
+            <article class="stack-card">
+              <div class="stack-card-head">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                  <path d="M3 12a9 3 0 0 0 18 0" />
+                </svg>
+                <h3>Datos</h3>
+              </div>
+              <ul class="tag-list mono">
+                <li>PostgreSQL</li>
+                <li>MySQL</li>
+                <li>SQLite</li>
+                <li>MongoDB Atlas</li>
+                <li>Supabase</li>
+                <li>Firebase</li>
+              </ul>
+            </article>
+
+            <article class="stack-card">
+              <div class="stack-card-head">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="4 17 10 11 4 5" />
+                  <line x1="12" y1="19" x2="20" y2="19" />
+                </svg>
+                <h3>Sistemas &amp; DevOps</h3>
+              </div>
+              <ul class="tag-list mono">
+                <li>Linux (Debian, Mint, Kali)</li>
+                <li>Docker</li>
+                <li>Git / GitHub</li>
+                <li>VMware</li>
+                <li>VirtualBox</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <div class="credentials-block" aria-labelledby="credentials-title">
+          <div class="credentials-head">
+            <p class="section-kicker mono">// trayectoria</p>
+            <h3 class="credentials-title" id="credentials-title">Experiencia &amp; Certificaciones</h3>
+          </div>
+
+          <div class="credentials-grid">
+            <article class="credential-card">
+              <p class="credential-date mono">May 2026 – Ago 2026</p>
+              <h4 class="credential-name">IT Department Intern — Hospital General de Tulancingo</h4>
+              <p class="credential-detail">
+                Soporte técnico Windows/redes, gestión de inventario TI, scripts <code>.bat</code>/VBA y desarrollo de TIMS-IC.
+              </p>
+            </article>
+
+            <article class="credential-card">
+              <p class="credential-date mono">Completado · 2026</p>
+              <h4 class="credential-name">TSU en Desarrollo de Software Multiplataforma</h4>
+              <p class="credential-detail">
+                Universidad Tecnológica de Tulancingo (UTEC).
+              </p>
+            </article>
+
+            <article class="credential-card">
+              <p class="credential-date mono">Oct 2026</p>
+              <h4 class="credential-name">Oracle Cloud Infrastructure AI Foundations 2026 (1Z0-1122-26)</h4>
+              <p class="credential-detail">
+                Curso completado.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lab / KRONK -->
+    <section class="section section-observe" id="lab" aria-labelledby="lab-title">
+      <div class="container">
+        <div class="lab-panel">
+          <div class="lab-info">
+            <p class="section-kicker mono">// 03. lab / kronk</p>
+            <h2 class="section-title" id="lab-title">Lab / KRONK</h2>
+            <p class="lab-description">
+              Más allá del código de negocio, experimento construyendo <strong>KRONK-OS</strong>
+              (mi propia distribución basada en Debian + XFCE), haciendo <strong>modelado 3D en Blender</strong>
+              y creando contenido gaming bajo la identidad <strong>KRONK</strong>.
+            </p>
+            <div class="lab-actions">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/noesolis07/KRONK_ISO"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Explorar KRONK-OS
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="https://www.instagram.com/noeslsm_/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram @noeslsm_
+              </a>
+            </div>
+          </div>
+
+          <div class="lab-terminal mono" aria-hidden="true">
+            <div class="terminal-bar">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="terminal-title">kronk@debian:~</span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="prompt">$</span> neofetch --minimal</p>
+              <p><span class="term-key">OS:</span> KRONK-OS (Debian + XFCE)</p>
+              <p><span class="term-key">3D:</span> Blender · escenas &amp; assets</p>
+              <p><span class="term-key">Media:</span> Contenido gaming · KRONK</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section section-observe" id="contacto" aria-labelledby="contacto-title">
+      <div class="container">
+        <div class="contact-card">
+          <p class="section-kicker mono">// 04. contacto</p>
+          <h2 class="section-title" id="contacto-title">¿Trabajamos juntos?</h2>
+          <p class="contact-description">
+            Estoy disponible para proyectos de desarrollo web/móvil, automatización Linux o vacantes en TI. Escríbeme y platicamos.
+          </p>
+          <p class="contact-note mono">CV disponible bajo solicitud.</p>
+
+          <div class="email-box">
+            <code class="email-address mono" id="email-text">noesolis058@gmail.com</code>
+            <div class="email-actions">
+              <button
+                class="btn btn-primary"
+                id="copy-email-btn"
+                type="button"
+                data-email="noesolis058@gmail.com"
+                aria-label="Copiar correo electrónico al portapapeles"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <span id="copy-email-label">Copiar correo</span>
+              </button>
+              <a class="btn btn-secondary" href="mailto:noesolis058@gmail.com">
+                Enviar correo
+              </a>
+            </div>
+          </div>
+
+          <p class="copy-feedback mono" id="copy-feedback" role="status" aria-live="polite"></p>
+
+          <div class="social-links" aria-label="Redes y perfiles">
+            <a class="social-link" href="https://github.com/noesolis07" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+              </svg>
+              GitHub
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/in/no%C3%A9-neftal%C3%AD-solis-martin-04603943a" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+              LinkedIn
+            </a>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Noé Solís · Hecho con HTML, CSS y JS</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
